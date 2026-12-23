@@ -18,7 +18,7 @@ Native taskbar, File Explorer, instant file search, Task Manager, Settings, Disk
 
 <br>
 
-<img src="docs/screenshots/taskbar.webp" width="900" alt="RustWind desktop preview">
+<img src="docs/tour.gif" width="880" alt="RustWind preview">
 
 </div>
 

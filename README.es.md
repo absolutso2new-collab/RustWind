@@ -18,7 +18,7 @@ Barra de tareas nativa, Explorador de archivos, búsqueda instantánea, Administ
 
 <br>
 
-<img src="docs/screenshots/taskbar.webp" width="900" alt="Vista previa de RustWind">
+<img src="docs/tour.gif" width="880" alt="Vista previa de RustWind">
 
 </div>
 

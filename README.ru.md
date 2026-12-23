@@ -18,7 +18,7 @@
 
 <br>
 
-<img src="docs/screenshots/taskbar.webp" width="900" alt="Превью RustWind">
+<img src="docs/tour.gif" width="880" alt="Превью RustWind">
 
 </div>
 
